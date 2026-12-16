@@ -26,4 +26,4 @@ Questionnaire survey of 141 students in Saudi Arabia, from Primary 4 to Secondar
 - `spss file.sav`: SPSS dataset
 
 ## Author
-Maryam Alburai, MSc Mathematics & Statistics ([github.com/mrymyosef](https://github.com/mrymyosef))
+Maryam Alburai, MSc Mathematics ([github.com/mrymyosef](https://github.com/mrymyosef))
